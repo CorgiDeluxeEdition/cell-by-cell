@@ -10,11 +10,11 @@ Last updated 2026-12-22
 
 ### What the app uses
 
-Cell by Cell copies only the pictures you choose with Apple’s photo picker or in Files. It keeps them on your device with your drawing names, paper and grid settings, finished cells and reference boards. The app asks for no permissions and has no account, analytics or advertising. The developer receives none of this.
+Cell by Cell copies only the pictures you choose with Apple’s photo picker or in Files. It keeps them on your device with your drawing names, paper and grid settings, finished cells and reference boards. If you choose to photograph your own drawing for “How close am I?”, the app asks for the camera; that photo is used on the device to lay your drawing over the original and is kept only if you save or share it. You can turn off camera access at any time in Settings, Apps, Cell by Cell, Camera; choosing a photo from your library or files still works. There is no account, analytics or advertising. The developer receives none of this.
 
 ### Sharing and services
 
-Nothing is sent by the app. A picture, list or grid leaves it only when you print it, share the grid PDF, or save a backup or text list to a place you choose; that printer, app or storage service then handles it. A backup file holds your drawings, ticks and photos and is not encrypted, so keep it somewhere you trust. There is no sync in this version. Apple handles the optional one-time purchase and restores; the developer receives no payment details.
+Nothing is sent by the app. A picture, list or grid leaves it only when you print it, share the grid PDF or your straightened drawing, or save a backup or text list to a place you choose; that printer, app or storage service then handles it. A backup file holds your drawings, checked cells and photos and is not encrypted, so keep it somewhere you trust. There is no sync in this version. Apple handles the optional one-time purchase and restores; the developer receives no payment details.
 
 ### Keeping and deleting data
 
